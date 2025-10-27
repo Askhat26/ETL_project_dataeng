@@ -1,0 +1,5 @@
+apache-airflow==2.8.1
+pandas>=1.5
+boto3>=1.26
+kaggle>=1.5.12  # optional: only if you want to programmatically download from Kaggle
+psycopg2-binary>=2.9
